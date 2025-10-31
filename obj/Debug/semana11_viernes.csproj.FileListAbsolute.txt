@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\sesion11\semana11_viernes\bin\Debug\semana11_viernes.exe.config
+C:\Users\UPN\Desktop\sesion11\semana11_viernes\bin\Debug\semana11_viernes.exe
+C:\Users\UPN\Desktop\sesion11\semana11_viernes\bin\Debug\semana11_viernes.pdb
+C:\Users\UPN\Desktop\sesion11\semana11_viernes\obj\Debug\semana11_viernes.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\sesion11\semana11_viernes\obj\Debug\semana11_viernes.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\sesion11\semana11_viernes\obj\Debug\semana11_viernes.exe
+C:\Users\UPN\Desktop\sesion11\semana11_viernes\obj\Debug\semana11_viernes.pdb
+C:\Users\UPN\Desktop\sesion11\semana11_viernes\obj\Debug\semana11_viernes.exe.config
